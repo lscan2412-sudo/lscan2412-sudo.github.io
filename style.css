@@ -1,0 +1,13 @@
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171b);--ink:light-dark(#1b1f27,#e8eaee);--soft:light-dark(#5b6270,#a3aab7);--line:light-dark(#d8dce3,#343943);--accent:light-dark(#1f4fd1,#8fb0ff)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,sans-serif}
+header,main,footer{max-width:680px;margin:auto;padding:20px}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-bottom:1px solid var(--line)}
+nav{display:flex;gap:20px}
+a{color:var(--accent);text-underline-offset:3px}
+nav a[aria-current]{color:var(--ink);font-weight:600;text-decoration:none}
+h1{font-size:32px;line-height:1.2;margin:24px 0 8px}
+h2{font-size:20px;margin:32px 0 8px}
+p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:6px}
+.lead{font-size:20px}.small,footer{color:var(--soft);font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:24px}
